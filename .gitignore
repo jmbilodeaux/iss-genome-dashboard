@@ -1,0 +1,22 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# macOS
+.DS_Store
+
+# Claude Code session files
+.claude/
+
+# Generated HTML artifacts (keep .md, not rendered HTML)
+PUBLICATION_OUTLINE.html
+PUBLICATION_OUTLINE_files/
+
+# Raw supplementary data (too large / contains journal files)
+../ScienceDirect_files*/
+
+# Downloaded genomes and intermediate pipeline outputs
+analysis_pipeline/genomes/
+analysis_pipeline/pangenome/prokka/
+analysis_pipeline/pangenome/panaroo/
+analysis_pipeline/defensefinder_results/
